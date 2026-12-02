@@ -9,4 +9,4 @@ print()
 print("student details")
 print("=======================")
 for key, value in student.items():
-    print(f"student{key}: {value}")
+    print(f"student {key}: {value}")
